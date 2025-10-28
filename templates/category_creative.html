@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="category-page">
+
+    <!-- Заголовок категории -->
+    <h1 class="category-title">
+        <img src="{{ url_for('static', filename='icons/creative.svg') }}" class="category-icon" alt="">
+        Креативные шаблоны
+    </h1>
+
+    <p class="category-desc">
+        Готовые документы для дизайнеров, копирайтеров, маркетологов и творческих специалистов.
+        Скачай, заполни и используй.
+    </p>
+
+    <!-- Сетка карточек шаблонов -->
+    <div class="templates-grid">
+
+        <div class="template-card">
+            <h3>Резюме креативного специалиста</h3>
+            <p>Профессиональное резюме для дизайнера / копирайтера / SMM. Поля для заполнения.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+        <div class="template-card">
+            <h3>Бриф на визуальный проект</h3>
+            <p>Отправь клиенту перед началом работы. Собирает все вводные по задаче.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+        <div class="template-card">
+            <h3>Коммерческое предложение на дизайн</h3>
+            <p>Готовый шаблон КП с ценой, этапами и условиями.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+        <div class="template-card">
+            <h3>Договор оказания креативных услуг</h3>
+            <p>Фриланс-договор с клиентом: сроки, оплата, права.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+        <div class="template-card">
+            <h3>Сопроводительное письмо</h3>
+            <p>Письмо для отклика на вакансию или проект. Работает как самопрезентация.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+    </div>
+
+    <!-- Назад -->
+    <div class="back-wrap">
+        <a class="back-link" href="{{ url_for('index') }}">← Назад на главную</a>
+    </div>
+
+</section>
+{% endblock %}

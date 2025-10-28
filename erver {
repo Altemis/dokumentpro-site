@@ -1,0 +1,18 @@
+[0;1;32m●[0m dokumentpro.service - DokumentPro Flask app
+     Loaded: loaded (]8;;file://5911405-im07279/etc/systemd/system/dokumentpro.service/etc/systemd/system/dokumentpro.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Tue 2025-10-28 15:53:23 UTC; 586ms ago
+   Main PID: 2393 (gunicorn)
+      Tasks: 3 (limit: 1108)
+     Memory: 33.1M (peak: 33.3M)
+        CPU: 257ms
+     CGroup: /system.slice/dokumentpro.service
+             ├─[0;38;5;245m2393 /var/www/dokumentpro/venv/bin/python3 /var/www/dokumentpro/venv/bin/gunicorn -w 2 -b 127.0.0.1:8000 app:app[0m
+             ├─[0;38;5;245m2433 /var/www/dokumentpro/venv/bin/python3 /var/www/dokumentpro/venv/bin/gunicorn -w 2 -b 127.0.0.1:8000 app:app[0m
+             └─[0;38;5;245m2434 /var/www/dokumentpro/venv/bin/python3 /var/www/dokumentpro/venv/bin/gunicorn -w 2 -b 127.0.0.1:8000 app:app[0m
+
+Oct 28 15:53:23 5911405-im07279 systemd[1]: Started dokumentpro.service - DokumentPro Flask app.
+Oct 28 15:53:23 5911405-im07279 gunicorn[2393]: [2025-10-28 15:53:23 +0000] [2393] [INFO] Starting gunicorn 23.0.0
+Oct 28 15:53:23 5911405-im07279 gunicorn[2393]: [2025-10-28 15:53:23 +0000] [2393] [INFO] Listening at: http://127.0.0.1:8000 (2393)
+Oct 28 15:53:23 5911405-im07279 gunicorn[2393]: [2025-10-28 15:53:23 +0000] [2393] [INFO] Using worker: sync
+Oct 28 15:53:23 5911405-im07279 gunicorn[2433]: [2025-10-28 15:53:23 +0000] [2433] [INFO] Booting worker with pid: 2433
+Oct 28 15:53:24 5911405-im07279 gunicorn[2434]: [2025-10-28 15:53:24 +0000] [2434] [INFO] Booting worker with pid: 2434

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="category-page">
+  <h1 class="category-title">
+    <img src="{{ url_for('static', filename='icons/designer.svg') }}" class="category-icon" alt="">
+    Дизайнеры
+  </h1>
+
+  <p class="category-desc">
+    Шаблоны документов для графических, веб- и UI/UX-дизайнеров: презентации, КП и договора.
+  </p>
+
+  <div class="templates-grid">
+
+    <div class="template-card">
+      <h3>Бриф на дизайн-проект</h3>
+      <p>Форма для клиента: цели, аудитория, стилистика, сроки. Идеальна для начала работы.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Договор на дизайн-услуги</h3>
+      <p>Готовый шаблон договора между дизайнером и заказчиком.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Презентация портфолио</h3>
+      <p>Структура презентации для Behance или личного сайта.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Коммерческое предложение</h3>
+      <p>Мини-КП для фрилансеров: пакет услуг, стоимость, сроки, преимущества.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Отчёт по проекту</h3>
+      <p>Шаблон для отчёта по дизайну: задачи, процесс, результат, визуалы.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+  </div>
+
+  <div class="back-wrap">
+    <a class="back-link" href="{{ url_for('index') }}">← Назад на главную</a>
+  </div>
+</section>
+{% endblock %}

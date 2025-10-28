@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>О нас - ДокументПро</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .about-hero {
+      background: linear-gradient(135deg, #00bcd4 0%, #0066ff 100%);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+      border-radius: 12px;
+      margin-bottom: 40px;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin: 40px 0;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(0, 255, 255, 0.3);
+      color: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
+      transition: 0.3s;
+    }
+
+    .stat-card:hover {
+      background: rgba(0, 255, 255, 0.1);
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.4);
+    }
+
+    .stat-number {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #00ffff;
+      display: block;
+    }
+
+    .about-section {
+      margin-top: 40px;
+      color: #e0f7ff;
+    }
+
+    .about-section h2 {
+      color: #00ffff;
+      margin-bottom: 15px;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .value-card {
+      background: rgba(0, 255, 255, 0.05);
+      border: 1px solid rgba(0, 255, 255, 0.3);
+      border-radius: 10px;
+      padding: 20px;
+      color: #e6ffff;
+      transition: 0.3s;
+    }
+
+    .value-card:hover {
+      background: rgba(0, 255, 255, 0.15);
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+    }
+
+    .btn-primary {
+      display: inline-block;
+      margin-top: 40px;
+      background: linear-gradient(90deg, #00bcd4, #0066ff);
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-primary:hover {
+      background: linear-gradient(90deg, #00ffff, #0080ff);
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+    }
+
+    body {
+      background-color: #0b0e13;
+      font-family: "Poppins", sans-serif;
+      padding: 40px;
+    }
+  </style>
+
+</head>
+<body>
+    <div class="container">
+        <!-- Герой-секция -->
+        <div class="about-hero">
+            <h1>ДокументПро — ваш надежный партнер в мире документов</h1>
+            <p>Более 1000 профессионалов уже используют наши шаблоны для эффективной работы</p>
+        </div>
+
+        <!-- Статистика -->
+        <div class="stats">
+            <div class="stat-card">
+                <span class="stat-number">30+</span>
+                <p>Профессиональных шаблонов</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">1000+</span>
+                <p>Довольных клиентов</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">99%</span>
+                <p>Положительных отзывов</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">24/7</span>
+                <p>Поддержка клиентов</p>
+            </div>
+        </div>
+
+        <!-- Наша миссия -->
+        <div class="about-section">
+            <h2>Наша миссия</h2>
+            <p>Мы помогаем профессионалам сосредоточиться на своей работе, избавляя от рутины создания документов. Наши шаблоны — это результат анализа лучших практик и требований современного бизнеса.</p>
+        </div>
+
+        <!-- Наши ценности -->
+        <div class="about-section">
+            <h2>Наши ценности</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>🎯 Профессионализм</h3>
+                    <p>Каждый шаблон создается при участии экспертов в своей области</p>
+                </div>
+                <div class="value-card">
+                    <h3>⚡ Эффективность</h3>
+                    <p>Экономьте до 3 часов на каждом документе с нашими шаблонами</p>
+                </div>
+                <div class="value-card">
+                    <h3>🛡️ Надежность</h3>
+                    <p>Все документы соответствуют актуальным требованиям законодательства</p>
+                </div>
+                <div class="value-card">
+                    <h3>💡 Инновации</h3>
+                    <p>Постоянно обновляем и улучшаем наши шаблоны</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Как мы работаем -->
+        <div class="about-section">
+            <h2>Как мы создаем наши шаблоны</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 30px 0;">
+                <div style="text-align: center; padding: 20px;">
+                    <div style="background: #667eea; color: white; width: 50px; height: 50px; line-height: 50px; border-radius: 50%; margin: 0 auto 15px;">1</div>
+                    <h4>Анализ</h4>
+                    <p>Изучаем требования и лучшие практики</p>
+                </div>
+                <div style="text-align: center; padding: 20px;">
+                    <div style="background: #667eea; color: white; width: 50px; height: 50px; line-height: 50px; border-radius: 50%; margin: 0 auto 15px;">2</div>
+                    <h4>Разработка</h4>
+                    <p>Создаем профессиональные шаблоны</p>
+                </div>
+                <div style="text-align: center; padding: 20px;">
+                    <div style="background: #667eea; color: white; width: 50px; height: 50px; line-height: 50px; border-radius: 50%; margin: 0 auto 15px;">3</div>
+                    <h4>Тестирование</h4>
+                    <p>Проверяем на реальных кейсах</p>
+                </div>
+                <div style="text-align: center; padding: 20px;">
+                    <div style="background: #667eea; color: white; width: 50px; height: 50px; line-height: 50px; border-radius: 50%; margin: 0 auto 15px;">4</div>
+                    <h4>Поддержка</h4>
+                    <p>Постоянно обновляем и улучшаем</p>
+                </div>
+            </div>
+        </div>
+
+       <!-- Для кого созданы шаблоны -->
+<div class="about-section">
+  <h2>Для кого созданы наши шаблоны</h2>
+  <div class="audience-grid">
+    <div class="audience-card">
+      <h4>👨‍💼 Фрилансеры и самозанятые</h4>
+      <p>Экономьте время на документах и сосредоточьтесь на клиентах.</p>
+    </div>
+    <div class="audience-card">
+      <h4>🏢 Малый и средний бизнес</h4>
+      <p>Стандартизируйте документооборот в компании и сэкономьте ресурсы.</p>
+    </div>
+    <div class="audience-card">
+      <h4>🎓 Студенты и начинающие специалисты</h4>
+      <p>Начните карьеру с профессиональными документами и резюме.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Призыв к действию -->
+<div class="cta-section">
+  <h2>Готовы работать эффективнее?</h2>
+  <p>Присоединяйтесь к тысячам пользователей, которые уже используют наши шаблоны.</p>
+  <a href="{{ url_for('index') }}" class="btn-primary" style="margin-top: 20px;">Начать использовать шаблоны</a>
+</div>
+
+
+        <a href="{{ url_for('index') }}" class="btn-primary" style="display: inline-block; margin-top: 40px;">← На главную</a>
+    </div>
+</body>
+</html>

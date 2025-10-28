@@ -1,0 +1,16 @@
+<svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#00F5FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <!-- Корзина -->
+    <path d="M10 16H16L20 46H48L52 26H22"></path>
+    <!-- Ручка -->
+    <path d="M26 26L20 10H44L50 26"></path>
+    <!-- Колёса -->
+    <circle cx="26" cy="52" r="2.5"></circle>
+    <circle cx="44" cy="52" r="2.5"></circle>
+  </g>
+  <defs>
+    <filter id="glow">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#00F5FF" flood-opacity="0.6"></feDropShadow>
+    </filter>
+  </defs>
+</svg>

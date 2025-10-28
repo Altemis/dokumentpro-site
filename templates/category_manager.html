@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="category-page">
+  <h1 class="category-title">
+    <img src="{{ url_for('static', filename='icons/manager.svg') }}" class="category-icon" alt="">
+    Менеджеры
+  </h1>
+
+  <p class="category-desc">
+    Готовые шаблоны для менеджеров проектов, продаж, HR и администраторов.
+  </p>
+
+  <div class="templates-grid">
+
+    <div class="template-card">
+      <h3>План продаж</h3>
+      <p>Шаблон Excel-структуры плана: клиенты, цели, статус, сумма сделок.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Отчёт о результатах</h3>
+      <p>Документ для еженедельного/ежемесячного подведения итогов работы.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Скрипт продаж</h3>
+      <p>Готовый сценарий общения с клиентом по телефону или переписке.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Коммерческое предложение</h3>
+      <p>Профессионально оформленное КП для партнёров и клиентов.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>План по KPI</h3>
+      <p>Универсальный шаблон постановки целей и показателей эффективности.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+  </div>
+
+  <div class="back-wrap">
+    <a class="back-link" href="{{ url_for('index') }}">← Назад на главную</a>
+  </div>
+</section>
+{% endblock %}

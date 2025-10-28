@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="category-page">
+
+    <h1 class="category-title">
+        <img src="{{ url_for('static', filename='icons/office.svg') }}" class="category-icon" alt="">
+        Для офиса
+    </h1>
+
+    <p class="category-desc">
+        Готовые рабочие документы для офиса: заявления, служебки, приказы, инструкции.
+    </p>
+
+    <div class="templates-grid">
+
+        <div class="template-card">
+            <h3>Заявление на отпуск</h3>
+            <p>Официальное обращение к руководителю. Рабочий юр. текст + поля для дат.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+        <div class="template-card">
+            <h3>Служебная записка</h3>
+            <p>Шаблон для внутренних вопросов: просьбы, обоснования, согласования.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+        <div class="template-card">
+            <h3>Акт выполненных работ</h3>
+            <p>Документ для закрытия работ между исполнителем и заказчиком.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+        <div class="template-card">
+            <h3>Инструкция офис-менеджера</h3>
+            <p>Обязанности, права и ответственность. Готово для печати/HR.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+        <div class="template-card">
+            <h3>Приказ о повышении зарплаты</h3>
+            <p>Официальный приказ для кадров и бухгалтерии.</p>
+            <a class="btn-primary" href="#">Скачать .txt</a>
+        </div>
+
+    </div>
+
+    <div class="back-wrap">
+        <a class="back-link" href="{{ url_for('index') }}">← Назад на главную</a>
+    </div>
+
+</section>
+{% endblock %}

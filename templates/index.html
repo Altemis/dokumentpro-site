@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ДокументПро — шаблоны резюме</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='/style.css') }}">/>
+</head>
+<body>
+    
+    
+
+  <!-- 🔷 Шапка -->
+  <header class="header">
+    <div class="logo">Документ<span>Про</span></div>
+    <nav class="nav">
+      <a href="/">Главная</a>
+      <a href="/blog">Блог</a>
+      <a href="/about">О нас</a>
+      <a href="/cart" class="cart">
+  <img src="/static/icons/cart.svg" alt="Корзина" class="cart-icon">
+</a>
+
+    </nav>
+  </header>
+
+  <!-- 🔹 Герой -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Создай резюме, которое заметят</h1>
+      <p>Профессиональные шаблоны Word и PDF. Скачай за 2 клика.</p>
+     <a href="#examples" class="btn-primary">Смотреть все шаблоны</a>
+
+    </div>
+  </section>
+
+  <section class="categories">
+  <h2>Популярные категории</h2>
+  <div class="category-grid">
+
+  <a href="/category/Креативные" class="cat">
+    <img src="/static/icons/creative.svg" class="cat-icon" alt="Креативные">
+    <span>Креативные</span>
+  </a>
+
+  <a href="/category/Для офиса" class="cat">
+    <img src="/static/icons/office.svg" class="cat-icon" alt="Для офиса">
+    <span>Для офиса</span>
+  </a>
+
+  <a href="/category/IT-специалисты" class="cat">
+    <img src="/static/icons/it.svg" class="cat-icon" alt="IT-специалисты">
+    <span>IT-специалисты</span>
+  </a>
+
+  <a href="/category/Менеджеры" class="cat">
+    <img src="/static/icons/manager.svg" class="cat-icon" alt="Менеджеры">
+    <span>Менеджеры</span>
+  </a>
+
+  <a href="/category/Студенты" class="cat">
+    <img src="/static/icons/student.svg" class="cat-icon" alt="Студенты">
+    <span>Студенты</span>
+  </a>
+
+  <a href="/category/Дизайнеры" class="cat">
+    <img src="/static/icons/designer.svg" class="cat-icon" alt="Дизайнеры">
+    <span>Дизайнеры</span>
+  </a>
+</div>
+
+</section>
+
+
+  <!-- 🔹 Галерея -->
+  <section class="examples-section" id="examples">
+    <h2>Примеры шаблонов</h2>
+    <div class="examples-grid">
+        <div class="example-card">
+            <img src="{{ url_for('static', filename='img/examples/example1.png') }}" alt="Пример 1" onclick="openPreview(this.src)">
+        </div>
+        <div class="example-card">
+            <img src="{{ url_for('static', filename='img/examples/example2.png') }}" alt="Пример 2" onclick="openPreview(this.src)">
+        </div>
+        <div class="example-card">
+            <img src="{{ url_for('static', filename='img/examples/example3.png') }}" alt="Пример 3" onclick="openPreview(this.src)">
+        </div>
+        <div class="example-card">
+            <img src="{{ url_for('static', filename='img/examples/example4.png') }}" alt="Пример 4" onclick="openPreview(this.src)">
+            </div>
+        <div class="example-card">
+            <img src="{{ url_for('static', filename='img/examples/example5.png') }}" alt="Пример 5" onclick="openPreview(this.src)">
+            </div>
+        <div class="example-card">
+            <img src="{{ url_for('static', filename='img/examples/example6.png') }}" alt="Пример 6" onclick="openPreview(this.src)">
+        </div>
+    </div>
+</section>
+
+
+  <!-- 🔹 Как работает -->
+ <section class="how">
+  <h2>Как это работает</h2>
+  <div class="steps">
+    <div class="step">
+      <img src="{{ url_for('static', filename='icons/select.svg') }}" alt="Выбери шаблон" class="how-icon">
+      <p>1. Выбери шаблон</p>
+    </div>
+    <div class="step">
+      <img src="{{ url_for('static', filename='icons/payment.svg') }}" alt="Оплати 99 ₽" class="how-icon">
+      <p>2. Оплати 99 ₽</p>
+    </div>
+    <div class="step">
+      <img src="{{ url_for('static', filename='icons/download.svg') }}" alt="Скачай резюме" class="how-icon">
+      <p>3. Скачай резюме</p>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- 🔹 FAQ -->
+  <section class="faq">
+    <h2>FAQ</h2>
+    <details>
+      <summary>В каком формате файлы?</summary>
+      <p>Файлы доступны в форматах DOCX и PDF.</p>
+    </details>
+    <details>
+      <summary>Как происходит оплата?</summary>
+      <p>Через YooKassa — безопасно и быстро.</p>
+    </details>
+    <details>
+      <summary>Что если шаблон не подошел?</summary>
+      <p>Мы вернем деньги в течение 24 часов.</p>
+    </details>
+  </section>
+
+  <footer>
+  <div>
+    © 2025 ДокументПро — шаблоны документов.<br>
+    <a href="{{ url_for('privacy') }}">Политика конфиденциальности</a> 
+     <a href="{{ url_for('terms') }}">Пользовательское соглашение</a>
+<a href="{{ url_for('contacts') }}">Контакты</a>
+
+
+  </div>
+  
+<div style="text-align:center; color:#00ffff; margin:30px 0; font-weight:600;">
+    👥 Всего посетителей: {{ total_visits }}
+</div>
+
+
+</footer>
+
+
+<!-- 🟦 Модальное окно предпросмотра -->
+<div id="previewModal" class="modal">
+  <span class="close" onclick="closePreview()">&times;</span>
+  <img class="modal-content" id="previewImage" alt="Пример шаблона">
+</div>
+
+<script>
+function openPreview(imgSrc) {
+  const modal = document.getElementById("previewModal");
+  const modalImg = document.getElementById("previewImage");
+  modal.style.display = "flex";
+  modalImg.src = imgSrc;
+}
+
+function closePreview() {
+  document.getElementById("previewModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>

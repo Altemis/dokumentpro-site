@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#00F5FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M34 10C24 10 14 18 14 28C14 34 18 38 24 38H26C25 40 24 42 24 44C24 46 26 48 28 48C31 48 33 46 34 44C35 42 36 40 36 38H38C46 38 50 34 50 28C50 18 44 10 34 10Z"></path>
+    <path d="M44 14C46 16 47 18 47 20"></path>
+    <path d="M20 28H20.01"></path>
+    <path d="M28 22H28.01"></path>
+    <path d="M40 24H40.01"></path>
+    <path d="M32 30H32.01"></path>
+    <path d="M48 42L40 34"></path>
+    <path d="M48 42C49 43 49 45 48 46L46 48C45 49 43 49 42 48L40 46C39 45 39 43 40 42L42 40"></path>
+  </g>
+  <defs>
+    <filter id="glow">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#00F5FF" flood-opacity="0.6"></feDropShadow>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="category-page">
+  <h1 class="category-title">
+    <img src="{{ url_for('static', filename='icons/student.svg') }}" class="category-icon" alt="">
+    Студенты
+  </h1>
+
+  <p class="category-desc">
+    Универсальные шаблоны для учёбы, стажировок и практики. Подойдут школьникам и студентам вузов.
+  </p>
+
+  <div class="templates-grid">
+
+    <div class="template-card">
+      <h3>Резюме студента без опыта</h3>
+      <p>Минималистичный шаблон с акцентом на навыки и обучение.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Отчёт по практике</h3>
+      <p>Полная структура: введение, описание организации, выводы. Готово к редактированию.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Мотивационное письмо</h3>
+      <p>Шаблон письма для поступления, гранта или стажировки.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Презентация проекта</h3>
+      <p>Пошаговый план создания учебной презентации с подсказками по слайдам.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>План диплома</h3>
+      <p>Готовая структура ВКР: главы, цели, методы, результаты, выводы.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+  </div>
+
+  <div class="back-wrap">
+    <a class="back-link" href="{{ url_for('index') }}">← Назад на главную</a>
+  </div>
+</section>
+{% endblock %}

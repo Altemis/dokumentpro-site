@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="blog-section">
+  <div class="container">
+    <h1>📰 Блог ДокументПро</h1>
+    <p class="subtitle">Советы, примеры и полезные материалы о документах и работе с ними.</p>
+
+    <div class="blog-grid">
+      {% for post in posts %}
+      <div class="blog-card">
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.preview }}</p>
+       <a href="{{ url_for('blog_post', post_id=post.id) }}" class="btn-primary">Читать</a>
+
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

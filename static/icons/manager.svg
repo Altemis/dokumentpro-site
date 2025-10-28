@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#00F5FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M12 48H52"></path>
+    <path d="M20 44V34"></path>
+    <path d="M30 44V28"></path>
+    <path d="M40 44V22"></path>
+    <path d="M20 34L30 28L40 22L46 26"></path>
+  </g>
+  <defs>
+    <filter id="glow">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#00F5FF" flood-opacity="0.6"></feDropShadow>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ title or "ДокументПро" }}</title>
+
+    <!-- Шрифт -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet"/>
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<div id="contactModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2>📞 Контакты</h2>
+    <p>Email: support@dokumentpro.ru</p>
+    <p>Telegram: <a href="https://t.me/ДокументПро" target="_blank">@ДокументПро</a></p>
+    <p>Время работы: Пн–Пт, 10:00–19:00 (МСК)</p>
+  </div>
+</div>
+
+
+<body>
+
+    <!-- Шапка -->
+ <header class="header">
+  <div class="container header-row">
+    <a href="{{ url_for('index') }}" class="logo">
+      <span>Документ</span><span class="accent">Про</span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="{{ url_for('index') }}">Главная</a>
+      <a href="{{ url_for('blog_page') }}">Блог</a>
+      <a href="javascript:void(0)" onclick="openModal()">О нас</a>
+      <a href="{{ url_for('cart_page') }}" class="cart-link">
+        <img src="{{ url_for('static', filename='icons/cart.svg') }}" alt="Корзина" />
+        {% if session.get('cart') %}
+          <span class="cart-count">{{ session['cart']|length }}</span>
+        {% endif %}
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- Yandex.Metrika informer --> <a href="https://metrika.yandex.ru/stat/?id=104877580&amp;from=informer" target="_blank" rel="nofollow">     <img src="https://metrika-informer.com/informer/104877580/3_1_FFFFFFFF_EFEFEFFF_0_pageviews"          style="width:88px; height:31px; border:0;"          alt="Яндекс.Метрика"          title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)"         /> </a> <!-- /Yandex.Metrika informer -->  <!-- Yandex.Metrika counter --> <script type="text/javascript">     (function(m,e,t,r,i,k,a){         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};         m[i].l=1*new Date();         for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)     })(window, document,'script','https://mc.webvisor.org/metrika/tag_ww.js?id=104877580', 'ym');      ym(104877580, 'init', {ssr:true, webvisor:true, trackHash:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true}); </script>  <!-- /Yandex.Metrika counter -->
+
+
+
+
+    <!-- Контент -->
+    <main class="page-content">
+        {% block content %}{% endblock %}
+    </main>
+
+        <!-- Футер -->
+    <footer>
+      <div class="footer-container">
+        <p>
+          © 2025 ДокументПро — шаблоны документов.
+          <br />
+          <a href="{{ url_for('privacy') }}">Политика конфиденциальности</a> |
+          <a href="{{ url_for('contacts') }}">Контакты</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>

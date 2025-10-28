@@ -1,0 +1,16 @@
+[0;1;32m●[0m nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (]8;;file://5911405-im07279/usr/lib/systemd/system/nginx.service/usr/lib/systemd/system/nginx.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Tue 2025-10-28 15:57:00 UTC; 13s ago
+       Docs: ]8;;man:nginx(8)man:nginx(8)]8;;
+    Process: 2454 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+    Process: 2456 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+   Main PID: 2457 (nginx)
+      Tasks: 2 (limit: 1108)
+     Memory: 1.7M (peak: 1.9M)
+        CPU: 14ms
+     CGroup: /system.slice/nginx.service
+             ├─[0;38;5;245m2457 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"[0m
+             └─[0;38;5;245m2458 "nginx: worker process"[0m
+
+Oct 28 15:57:00 5911405-im07279 systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Oct 28 15:57:00 5911405-im07279 systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.

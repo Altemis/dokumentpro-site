@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="category-page">
+  <h1 class="category-title">
+    <img src="{{ url_for('static', filename='icons/it.svg') }}" class="category-icon" alt="">
+    IT-специалисты
+  </h1>
+
+  <p class="category-desc">
+    Подборка документов для программистов, разработчиков, тестировщиков и системных администраторов.
+  </p>
+
+  <div class="templates-grid">
+
+    <div class="template-card">
+      <h3>Резюме разработчика</h3>
+      <p>Современный формат с блоками: навыки, стэк, проекты, ссылки на GitHub.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Техническое задание (ТЗ)</h3>
+      <p>Универсальный шаблон для постановки задач в IT-проекте. Структура и поля готовы.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Документ по API</h3>
+      <p>Пример описания REST API: методы, параметры, коды ошибок, структура ответа.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>Отчёт о тестировании</h3>
+      <p>Тест-кейсы, результаты и ошибки в едином формате. Готово к заполнению QA-специалистом.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+    <div class="template-card">
+      <h3>План внедрения системы</h3>
+      <p>Структура документа с этапами, ответственными и контрольными точками.</p>
+      <a class="btn-primary" href="#">Скачать .txt</a>
+    </div>
+
+  </div>
+
+  <div class="back-wrap">
+    <a class="back-link" href="{{ url_for('index') }}">← Назад на главную</a>
+  </div>
+</section>
+{% endblock %}
